@@ -171,7 +171,7 @@ page = st.sidebar.radio(
         "AI Forecasting",
         "Sentiment Intelligence",
         "Model Arena",
-        "Engineering Lab"
+        "Engineering Lab", "AI Research Agent"
     ]
 )
 
@@ -687,8 +687,13 @@ elif page == "Engineering Lab":
         "trading profitability."
     )
 
+
+elif page == "AI Research Agent":
+    from research_agent import render_research_agent
+    render_research_agent()
+
 st.divider()
 st.caption(
-    "QuantEdge AI V1 | PyTorch · Chronos-2 · "
+    "QuantEdge AI V2 | Qwen3-8B · vLLM · PyTorch · Chronos-2 · "
     "FinBERT · DuckDB · LoRA · QLoRA · NVIDIA Thor"
 )

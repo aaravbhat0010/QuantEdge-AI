@@ -1,0 +1,252 @@
+[
+  {
+    "ticker": "AAPL",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze AAPL's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "MSFT",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze MSFT's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "NVDA",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze NVDA's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "AMD",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze AMD's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "INTC",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze INTC's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "IBM",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze IBM's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "ORCL",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze ORCL's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "CSCO",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze CSCO's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "ADBE",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze ADBE's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "CRM",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze CRM's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "GOOGL",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze GOOGL's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "META",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze META's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "NFLX",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze NFLX's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "DIS",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze DIS's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "CMCSA",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze CMCSA's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "JPM",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze JPM's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "BAC",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze BAC's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "GS",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze GS's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "MS",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze MS's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "WFC",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze WFC's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "V",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze V's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "MA",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze MA's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "JNJ",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze JNJ's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "PFE",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze PFE's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "MRK",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze MRK's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "UNH",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze UNH's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "ABBV",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze ABBV's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "ABT",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze ABT's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "AMZN",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze AMZN's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "TSLA",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze TSLA's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "HD",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze HD's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "MCD",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze MCD's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "NKE",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze NKE's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "SBUX",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze SBUX's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "WMT",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze WMT's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "COST",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze COST's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "KO",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze KO's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "PEP",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze PEP's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "PG",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze PG's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "XOM",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze XOM's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "CVX",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze CVX's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "COP",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze COP's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "CAT",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze CAT's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "BA",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze BA's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "GE",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze GE's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "UPS",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze UPS's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "NEE",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze NEE's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "DUK",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze DUK's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "LIN",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze LIN's financial performance on December 14, 2023."
+  },
+  {
+    "ticker": "FCX",
+    "as_of_date": "2023-12-14",
+    "question": "Analyze FCX's financial performance on December 14, 2023."
+  }
+]
